@@ -1,5 +1,6 @@
 # Tiny Tapeout project information
 project:
+  wokwi_id: 0
   title:        "first_count"      # Project title
   author:       "souzer5"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
